@@ -1,29 +1,21 @@
-# Week 13: Secure Login System - Programming Paradigms Demonstration
+# Menu Makers Authentication System - Programming Paradigms Demonstration
 
-## 🚀 **Live Deployments**
+## 🚀 **Live Deployment**
 
-### 🔥 **Full Working Application** (Recommended)
-**Vercel Deployment**: *Coming soon - deploy in 5 minutes!*
+### 🔥 **Full Working Application**
+**Vercel Deployment**: **[https://menu-makers-auth-system.vercel.app/](https://menu-makers-auth-system.vercel.app/)**
 - ✅ **Complete Authentication System**
 - ✅ User Registration & Login
 - ✅ Session Management
 - ✅ All API Routes Working
 - ✅ Security Features Active
 
-### 🎨 **UI Showcase** 
-**GitHub Pages**: https://menu-makers.github.io/menu-makers-auth-system/
-- ✅ Beautiful Interface Design
-- ✅ Responsive Layout
-- ✅ Menu Makers Branding
-- ⚠️ Forms display only (no backend)
+**Quick Deploy**: Import this repository into [Vercel](https://vercel.com) for instant deployment with full functionality.
 
-> 📖 **See `DUAL-DEPLOYMENT.md` for complete deployment guide**
-
----
 
 ## 📋 Project Overview
 
-This project is a comprehensive secure login system developed for Week 13 of the Full Stack Software Development internship program. It demonstrates the practical implementation of three fundamental programming paradigms:
+This project is a comprehensive secure authentication system developed for Menu Makers. It demonstrates the practical implementation of three fundamental programming paradigms:
 
 1. **Procedural Programming** - Step-by-step authentication flows
 2. **Object-Oriented Programming** - User management classes and services
@@ -208,10 +200,10 @@ const hashPassword = async (password: string): Promise<string> => {
 
 ### Installation
 
-1. **Clone or download the project files**
+1. **Clone the repository**
    ```bash
-   # Files should be in your workspace directory
-   cd "week 12"  # Navigate to your project directory
+   git clone https://github.com/Menu-Makers/menu-makers-auth-system.git
+   cd menu-makers-auth-system
    ```
 
 2. **Install dependencies**
@@ -429,11 +421,10 @@ RATE_LIMIT_MAX_ATTEMPTS=5
 
 ## 📄 License
 
-This project is created for educational purposes as part of the Full Stack Software Development internship program. All code is provided as-is for learning and demonstration purposes.
+This project is created for demonstrating secure authentication systems and programming paradigms. All code is provided for learning and demonstration purposes.
 
 ---
 
-**Project Completed**: Week 13, December 2025  
-**Author**: Full Stack Software Development Intern  
-**Course**: CPL-5559-[FSDS]  
+**Project**: Menu Makers Authentication System, December 2025  
+**Company**: Menu Makers  
 **Focus**: Programming Paradigms in Secure Authentication Systems
