@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "next lint",
     "test": "jest",
-    "test:watch": "jest --watch"
+    "test:watch": "jest --watch",
+    "export": "next build && next export",
+    "deploy": "npm run export && gh-pages -d out"
   },
   "dependencies": {
     "autoprefixer": "^10.4.22",

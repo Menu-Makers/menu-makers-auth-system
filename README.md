@@ -1,5 +1,26 @@
 # Week 13: Secure Login System - Programming Paradigms Demonstration
 
+## 🚀 **Live Deployments**
+
+### 🔥 **Full Working Application** (Recommended)
+**Vercel Deployment**: *Coming soon - deploy in 5 minutes!*
+- ✅ **Complete Authentication System**
+- ✅ User Registration & Login
+- ✅ Session Management
+- ✅ All API Routes Working
+- ✅ Security Features Active
+
+### 🎨 **UI Showcase** 
+**GitHub Pages**: https://menu-makers.github.io/menu-makers-auth-system/
+- ✅ Beautiful Interface Design
+- ✅ Responsive Layout
+- ✅ Menu Makers Branding
+- ⚠️ Forms display only (no backend)
+
+> 📖 **See `DUAL-DEPLOYMENT.md` for complete deployment guide**
+
+---
+
 ## 📋 Project Overview
 
 This project is a comprehensive secure login system developed for Week 13 of the Full Stack Software Development internship program. It demonstrates the practical implementation of three fundamental programming paradigms:
