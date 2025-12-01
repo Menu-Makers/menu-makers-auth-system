@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary-teal: #00b4a6;
+  --primary-turquoise: #00d4c7;
+  --secondary-teal: #008f85;
+  --accent-teal: #4fd1c7;
+  --light-teal: #e6fffc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: linear-gradient(135deg, #e6fffc 0%, #f0fdfa 100%);
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+/* Company Brand Gradient */
+.brand-gradient {
+  background: linear-gradient(135deg, #00b4a6 0%, #00d4c7 50%, #4fd1c7 100%);
+}
+
+.brand-gradient-text {
+  background: linear-gradient(135deg, #00b4a6 0%, #00d4c7 50%, #4fd1c7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Brand Button Styles */
+.btn-brand {
+  background: linear-gradient(135deg, #00b4a6 0%, #00d4c7 100%);
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-brand:hover {
+  background: linear-gradient(135deg, #008f85 0%, #00b4a6 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 180, 166, 0.3);
+}
+
+.btn-brand:disabled {
+  background: #a0a0a0;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Input Focus Styles */
+.input-brand:focus {
+  border-color: var(--primary-teal);
+  --tw-ring-color: var(--accent-teal);
+}
+
+/* Card Styles */
+.card-brand {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 180, 166, 0.1);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
